@@ -18,6 +18,10 @@
 
 📦 **HaaNaa** - An opinion trading platform by our organization **IntelXLabs**.
 
+📦 **Accounting Application** - A complete E2E accounting for HOAs, built by **IntelXLabs**.
+
+📦 **API Integration Platform** - A multi-tenant IOT device integration platform, built by **IntelXLabs**.
+
 🛠 **LearnInBit** - A best in class E2E code learning platform tailored for multi-tenancy.
 
 🔗 More Projects: [My GitHub Repositories](https://github.com/NimishKashyap)
